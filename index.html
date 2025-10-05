@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Syed Zulfiqar's Tribute to Syeda Bushra Sherazi ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Load a romantic font -->
+    <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Global Reset */
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and Layout */
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1f1c2c, #0d0a1b); /* Dark, deep gradient */
+            color: #f7f7f7;
+            font-family: 'Charm', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; /* Hide overflow for animations */
+            text-align: center;
+        }
+
+        /* Container for all screens */
+        .screen-container {
+            width: 95%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        h1, h2, p {
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        /* --- Initial Screen Styles --- */
+
+        #initial-screen h1 {
+            font-size: 3.5rem;
+            color: #ff99aa; /* Soft pink */
+            animation: pulse 1.5s infinite alternate;
+        }
+        
+        #initial-screen p {
+            font-size: 1.5rem;
+            color: #e0e0e0;
+        }
+
+        /* --- Button Styling --- */
+        button {
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-family: 'Charm', cursive;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(45deg, #ff4d6d, #ff8fa3);
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 8px 15px rgba(255, 77, 109, 0.4);
+            transition: all 0.3s ease;
+            transform-style: preserve-3d;
+        }
+
+        button:hover {
+            background: linear-gradient(45deg, #ff8fa3, #ff4d6d);
+            transform: scale(1.05) rotateX(5deg);
+        }
+
+        button:active {
+            box-shadow: 0 2px 5px rgba(255, 77, 109, 0.6);
+            transform: scale(0.98);
+        }
+
+        /* --- Game Screen Styles --- */
+        #game-screen {
+            padding: 0;
+        }
+
+        #game-screen p {
+            font-size: 1.3rem;
+            margin: 10px 0;
+        }
+
+        #heart-container {
+            width: 100%;
+            height: 300px;
+            position: relative;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 10px;
+            margin-top: 20px;
+            overflow: hidden;
+            border: 1px dashed #ff99aa44;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 30px;
+            cursor: pointer;
+            user-select: none;
+            color: #ff4d6d;
+            animation: pulse 1s infinite;
+            transition: opacity 0.2s, transform 0.2s;
+            filter: drop-shadow(0 0 5px #ff4d6d);
+        }
+        
+        .heart:hover {
+            transform: scale(1.2);
+            filter: drop-shadow(0 0 10px #ff4d6d);
+        }
+
+        /* --- Final Screen Styles --- */
+
+        #final-screen {
+            position: relative;
+            padding: 40px 20px;
+            animation: revealFinal 2s forwards;
+            background: linear-gradient(180deg, #3a0000, #140000);
+            border: 5px solid gold;
+        }
+
+        .final-message {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: gold;
+            margin-bottom: 30px;
+            text-shadow: 0 0 15px #ffcc00, 0 0 20px #ff0077;
+            opacity: 0;
+            animation: textGlow 1s forwards 2.5s; /* Delay the text reveal */
+            line-height: 1.2;
+        }
+
+        .proposal-question {
+            font-size: 3.5rem;
+            color: #ff99aa;
+            margin-top: 15px;
+            text-shadow: 0 0 10px #ff99aa;
+            opacity: 0;
+            animation: textGlow 1s forwards 3s;
+        }
+
+        /* --- Animations --- */
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+
+        @keyframes revealFinal {
+            0% { opacity: 0; transform: scale(0.5); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes textGlow {
+            to { opacity: 1; }
+        }
+        
+        /* Particle/Confetti effect for Final Screen */
+        .confetti {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .confetti div {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: gold;
+            border-radius: 50%;
+            opacity: 0;
+            animation: confetti-fall 3s linear infinite;
+        }
+
+        /* Animation for particles falling */
+        @keyframes confetti-fall {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="screen-container">
+        <!-- 1. Initial Screen -->
+        <div id="initial-screen">
+            <!-- UPDATED TEXT: Mom's name and Loving declaration -->
+            <h1 class="birthday-text">I LOVE YOU, Syeda Bushra Sherazi! ❤️</h1>
+            <p>This special message is just for the best mother in the world...</p>
+            <button id="open-button">OPEN</button>
+        </div>
+
+        <!-- 2. Game Screen -->
+        <div id="game-screen" style="display:none;">
+            <h2>Capture the Love! ❤️</h2>
+            <p>Click on 10 hearts to unlock the final message.</p>
+            <p>Hearts captured: <span id="hearts-captured">0</span>/10</p>
+            <div id="heart-container">
+                <!-- Hearts will be generated here by JavaScript -->
+            </div>
+        </div>
+
+        <!-- 3. Final Screen -->
+        <div id="final-screen" style="display:none;">
+            <div class="confetti" id="confetti-container"></div>
+            <p class="final-message">
+                My dearest Mom, Syeda Bushra Sherazi,<br>
+                You are my past, my present, and my future.
+            </p>
+            <h1 class="proposal-question">
+                Syed Zulfiqar says: I love you, Mom! ❤️
+            </h1>
+        </div>
+    </div>
+    
+    <script>
+        // DOM Elements
+        const initialScreen = document.getElementById('initial-screen');
+        const openButton = document.getElementById('open-button');
+        const gameScreen = document.getElementById('game-screen');
+        const finalScreen = document.getElementById('final-screen');
+        const heartsCapturedEl = document.getElementById('hearts-captured');
+        const heartContainer = document.getElementById('heart-container');
+        const confettiContainer = document.getElementById('confetti-container');
+
+        // Game Constants
+        const TARGET_HEARTS = 10;
+        let heartsCaptured = 0;
+        let gameInterval = null;
+        let confettiInterval = null;
+        
+        // --- Screen Transition Logic ---
+
+        openButton.addEventListener('click', () => {
+            initialScreen.style.display = 'none';
+            gameScreen.style.display = 'block';
+            startGame();
+        });
+
+        // --- Game Logic ---
+
+        function handleHeartClick(event) {
+            if (heartsCaptured < TARGET_HEARTS) {
+                // Remove the clicked heart (visually captured)
+                event.target.remove();
+                
+                // Update counter
+                heartsCaptured++;
+                heartsCapturedEl.textContent = heartsCaptured;
+
+                // Check for win condition
+                if (heartsCaptured >= TARGET_HEARTS) {
+                    endGame();
+                }
+            }
+        }
+
+        function createHeart() {
+            if (heartsCaptured >= TARGET_HEARTS) return;
+
+            const heart = document.createElement('span');
+            heart.classList.add('heart');
+            heart.textContent = '🖤';
+            
+            // Random positioning within the container
+            const containerWidth = heartContainer.clientWidth;
+            const containerHeight = heartContainer.clientHeight;
+            
+            // Generate random coordinates (ensure heart stays within bounds)
+            const x = Math.random() * (containerWidth - 40); // -40 for heart size buffer
+            const y = Math.random() * (containerHeight - 40);
+            
+            heart.style.left = `${x}px`;
+            heart.style.top = `${y}px`;
+
+            heart.addEventListener('click', handleHeartClick);
+            heartContainer.appendChild(heart);
+
+            // Remove heart after a timeout if not captured (to prevent clutter)
+            setTimeout(() => {
+                if (heart.parentNode === heartContainer) {
+                    heart.remove();
+                }
+            }, 3000); 
+        }
+
+        function startGame() {
+            // Clear any existing hearts/intervals
+            heartContainer.innerHTML = ''; 
+            heartsCaptured = 0;
+            heartsCapturedEl.textContent = 0;
+
+            // Start heart generation (one heart every 500ms)
+            gameInterval = setInterval(createHeart, 500);
+        }
+
+        function endGame() {
+            clearInterval(gameInterval);
+            gameInterval = null;
+            heartContainer.innerHTML = ''; // Clear final hearts
+            
+            // Transition to the final proposal screen
+            gameScreen.style.display = 'none';
+            finalScreen.style.display = 'flex';
+            
+            // Start the celebration effects
+            startConfetti();
+        }
+        
+        // --- Final Screen Effects (Confetti) ---
+        
+        function createConfetti() {
+            const particle = document.createElement('div');
+            particle.classList.add('confetti-particle');
+            
+            // Set random color (gold/pink/white theme)
+            const colors = ['gold', '#ff99aa', 'white'];
+            particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+            
+            // Set random size and position
+            const size = 5 + Math.random() * 10;
+            particle.style.width = `${size}px`;
+            particle.style.height = `${size}px`;
+            particle.style.left = Math.random() * 100 + 'vw';
+            
+            // Randomize animation duration and delay
+            particle.style.animationDuration = (3 + Math.random() * 4) + 's';
+            particle.style.animationDelay = (Math.random() * 0.5) + 's';
+
+            confettiContainer.appendChild(particle);
+
+            // Clean up old particles
+            setTimeout(() => {
+                particle.remove();
+            }, 5000);
+        }
+
+        function startConfetti() {
+            // Generate a burst of particles initially
+            for (let i = 0; i < 50; i++) {
+                createConfetti();
+            }
+            
+            // Continuously generate particles
+            confettiInterval = setInterval(createConfetti, 100);
+            
+            // Stop confetti after a few seconds
+            setTimeout(() => {
+                clearInterval(confettiInterval);
+            }, 10000); // 10 seconds of celebration
+        }
+
+    </script>
+
+</body>
+</html>
